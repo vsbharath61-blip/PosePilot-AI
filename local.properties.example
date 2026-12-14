@@ -1,0 +1,12 @@
+# Copy the two optional lines below into local.properties (Android Studio creates that file
+# for you and already puts sdk.dir in it). local.properties is git-ignored, so values here
+# never end up on GitHub.
+
+# Contact info sent in the User-Agent header. Wikimedia and OpenStreetMap ask every app to
+# identify itself with a way to reach the developer. Use your e-mail or project URL.
+UA_CONTACT=https://github.com/your-username/posepilot-ai
+
+# OPTIONAL: URL of YOUR OWN backend proxy that turns a text prompt into an illustration.
+# Never put an image-generation API key in the app itself - anything inside an APK can be
+# extracted. The proxy holds the key on the server side. Leave empty to disable the feature.
+IMAGE_PROXY_URL=

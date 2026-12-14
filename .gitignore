@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# Secrets never go into git
+secrets.properties
+*.jks
+*.keystore
+# Downloaded at build time (see app/build.gradle.kts -> downloadPoseModel)
+/app/src/main/assets/*.task
+# Python evaluation artefacts
+evaluation/.venv/
+evaluation/__pycache__/
+evaluation/results/
+
+# JVM crash dumps
+hs_err_pid*.log
+replay_pid*.log
